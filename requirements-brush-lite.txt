@@ -1,0 +1,4 @@
+# Minimal deps for brush_image_mask_gui.py when you do NOT use the `g` SAM3 key.
+# 仅手绘、不使用 g 键 SAM3 预标注时，可只安装本文件依赖。
+numpy>=1.22
+opencv-python>=4.7
